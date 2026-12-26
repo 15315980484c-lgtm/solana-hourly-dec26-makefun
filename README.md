@@ -1,5 +1,6 @@
 # Hourly Solana Trading Bot
 
+[![make.fun · u-anhtan7d123-hourly-solana-trading-bb48c7e2](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)](https://make.fun/competitions/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
 [![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/15315980484c-lgtm/solana-hourly-dec26-makefun/rank.svg)](https://make.fun/competitions/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
 [![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/15315980484c-lgtm/solana-hourly-dec26-makefun/reward.svg)](https://make.fun/competitions/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
 
